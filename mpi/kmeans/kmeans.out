@@ -1,0 +1,20 @@
+Number of MPI procedures: 1
+        nloops =  10   (total = 27.7183s)  (per loop =  2.7718s)
+
+Number of MPI procedures: 2
+        nloops =  10   (total = 13.8749s)  (per loop =  1.3875s)
+
+Number of MPI procedures: 4
+        nloops =  10   (total =  6.9647s)  (per loop =  0.6965s)
+
+Number of MPI procedures: 8
+        nloops =  10   (total =  3.4894s)  (per loop =  0.3489s)
+
+Number of MPI procedures: 16
+        nloops =  10   (total =  1.7637s)  (per loop =  0.1764s)
+
+Number of MPI procedures: 32
+        nloops =  10   (total =  0.8969s)  (per loop =  0.0897s)
+        
+Number of MPI procedures: 64
+        nloops =  10   (total =  0.4632s)  (per loop =  0.0463s)

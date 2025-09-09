@@ -1,0 +1,14 @@
+Threads: 1, FW_SR, 1024, 16, 0.4192
+Threads: 1, FW_SR, 2048, 16, 3.4338
+Threads: 1, FW_SR, 4096, 16, 26.4863
+Threads: 2, FW_SR, 1024, 16, 0.3487
+Threads: 2, FW_SR, 2048, 16, 2.5793
+Threads: 2, FW_SR, 4096, 16, 21.0166
+Threads: 4, FW_SR, 1024, 16, 0.3675
+Threads: 4, FW_SR, 2048, 16, 2.7156
+Threads: 4, FW_SR, 4096, 16, 21.3500
+Threads: 8, FW_SR, 1024, 16, 0.3677
+Threads: 8, FW_SR, 2048, 16, 2.6687
+Threads: 8, FW_SR, 4096, 16, 21.7488
+Threads: 16, FW_SR, 1024, 16, 0.4109
+Threads: 16, FW_SR, 2048, 16, 2.7748
